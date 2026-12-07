@@ -14,27 +14,27 @@ AS25124	datak	DATAK Datak Company LLC	7	1
 AS25184	afranet	AFRANET Afranet	12	1
 AS31549	shatel	RASANA Aria Shatel PJSC	15	1
 AS3263	pishgaman	Pishgaman Pishgaman Toseeh Ertebatat Company (Private Joint Stock)	1	0
-AS34369	shatel	AS-SHATELMOBILE Aria Shatel PJSC	6	2
+AS34369	shatel	AS-SHATELMOBILE Aria Shatel PJSC	5	2
 AS34636	asiatech	Laser-AS Asiatech Data Transmission company	0	0
 AS34837	ipm	IRANET-IPM Institute for Research in Fundamental Sciences	18	0
-AS34918	pishgaman	PISHGAMAN-DATACENTER Pishgaman Toseeh Ertebatat Company (Private Joint Stock)	8	0
-AS39074	sepanta	IR-SEPANTA Sepanta Communication Development Co. Ltd	29	1
+AS34918	pishgaman	PISHGAMAN-DATACENTER Pishgaman Toseeh Ertebatat Company (Private Joint Stock)	7	0
+AS39074	sepanta	IR-SEPANTA Sepanta Communication Development Co. Ltd	30	1
 AS39164	fanava	FIDC Dade Samane Fanava Company (PJS)	0	0
 AS39308	ask	ASK-AS ANDISHE SABZ KHAZAR CO. P.J.S.	5	0
 AS39501	nedagostar	NGSAS-NedaGostarSaba Parvaresh Dadeha Co. Private Joint Stock	63	0
 AS41689	asiatech	EDGE-NETWORK Asiatech Data Transmission company	0	0
-AS41881	fanava	Fanava-AS Fanava Group	34	2
-AS42337	respina	RESPINA-AS Respina Networks & Beyond PJSC	108	3
+AS41881	fanava	Fanava-AS Fanava Group	35	2
+AS42337	respina	RESPINA-AS Respina Networks & Beyond PJSC	108	2
 AS43245	datak	DATAKIX Datak Company LLC	0	0
 AS43343	fanap	FANAPTELECOM Tose'h Fanavari Ertebabat Pasargad Arian Co. PJS	0	0
 AS43358	mci	MCCI Mobile Communication Company of Iran PLC	0	0
-AS43754	asiatech	ASIATECH Asiatech Data Transmission company	56	3
+AS43754	asiatech	ASIATECH Asiatech Data Transmission company	57	3
 AS44244	mtn	IranCell-AS Iran Cell Service and Communication Company	12	9
 AS44966	fanap	FANAP_INFRA_ASN Zirsakht Fanavari Etelaat va Ertebatat Pasargad Aryan PJS	0	0
 AS47330	mobinnet	Mobinnet-AS Mobin Net Communication Company (Private Joint Stock)	5	0
 AS48159	tic	TIC-AS Telecommunication Infrastructure Company	6	1
 AS49100	pishgaman	IR-THR-PTE Pishgaman Toseeh Ertebatat Company (Private Joint Stock)	39	3
-AS49666	tic	TIC-GW-AS Telecommunication Infrastructure Company	6	2
+AS49666	tic	TIC-GW-AS Telecommunication Infrastructure Company	5	2
 AS50722	tic	IR-IX-ASN Telecommunication Infrastructure Company	0	0
 AS50810	mobinnet	Mobinnet-AS Mobin Net Communication Company (Private Joint Stock)	71	0
 AS50992	tic	IR-IXP-ASN Telecommunication Infrastructure Company	0	0
@@ -50,7 +50,7 @@ AS57755	pishgaman	NARIN Pishgaman Toseeh Ertebatat Company (Private Joint Stock)
 AS57831	pishgaman	MANISAFA Pishgaman Toseeh Ertebatat Company (Private Joint Stock)	0	1
 AS58085	tci	TCE-ASN Iran Telecommunication Company PJS	0	0
 AS58216	pishgaman	Poyan_Pishro_Larestan Pishgaman Toseeh Ertebatat Company (Private Joint Stock)	0	0
-AS58224	tci	TCI Iran Telecommunication Company PJS	502	2
+AS58224	tci	TCI Iran Telecommunication Company PJS	499	2
 AS59441	hostiran	Hostiran-Network NOAVARAN SHABAKEH SABZ MEHREGAN (Ltd.)	31	6
 AS59442	mabna	SSJCO GOSTARESH-E-ERTEBATAT-E MABNA COMPANY (Private Joint Stock)	1	0
 AS59481	pishgaman	ErfanNetFarsInternetandSupportServicesCompany Pishgaman Toseeh Ertebatat Company (Private Joint Stock)	0	0
@@ -58,9 +58,9 @@ AS59587	tci	IR-T-10 Iran Telecommunication Company PJS	0	0
 AS59628	tci	TCGOL Iran Telecommunication Company PJS	0	0
 AS59703	nedagostar	IRTRANSIT1 Parvaresh Dadeha Co. Private Joint Stock	5	0
 AS60077	asiatech	AT-CLOUD Asre Dadeha Asiatech	4	1
-AS60976	parsonline	POL Parsan Lin Co. PJS	15	0
+AS60976	parsonline	POL Parsan Lin Co. PJS	16	0
 AS61036	fanava	FanavaDP-AS Fanava Group	0	0
 AS61061	parsonline	Pars-online Parsan Lin Co. PJS	1	0
 AS62140	rightel	RIGHTEL-DC "Rightel Communication Service Company PJS"	1	0
 AS62442	fanava	Dade-Samane-Fanava Dade Samane Fanava Company (PJS)	7	2
-AS6736	ipm	IRANET-IPM Institute for Research in Fundamental Sciences	6	0
+AS6736	ipm	IRANET-IPM Institute for Research in Fundamental Sciences	6	1
